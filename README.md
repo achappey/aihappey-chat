@@ -1,5 +1,8 @@
 # aihappey-chat
 
+> [!NOTE]
+> This project is in maintenance mode. More control, less friction at [Streaik](https://github.com/Streaik/streaik-web).
+
 A browser-based AI chat client with streaming, provider switching, Agents, [MCP](https://modelcontextprotocol.io/), [Skills](https://agentskills.io), [Plugins](https://agent-plugins.org), files and rich response rendering.
 
 Connect compatible AI APIs, agent runtimes and MCP servers directly from the client.
